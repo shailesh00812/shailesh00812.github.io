@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+  <title>Join Family Ledger</title>
+  <link rel="stylesheet" href="./join.css">
+  <script type="module" src="./join.mjs"></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Family Ledger</p>
+    <section id="invitation" hidden>
+      <h1>Join your group</h1>
+      <p>Open Family Ledger, sign in, then confirm the invitation. If it’s your first install, return to this link after installing.</p>
+      <a id="open-app" class="button primary" href="#" rel="noreferrer">Open Family Ledger</a>
+      <div class="code">
+        <label for="pairing-code">Pairing code</label>
+        <input id="pairing-code" readonly autocomplete="off" autocapitalize="off" spellcheck="false">
+        <button id="copy-code" type="button">Copy code</button>
+      </div>
+      <p id="copy-status" class="status" role="status"></p>
+      <p class="small">If the app didn’t open, use your regular browser or enter the code in <strong>Family → Join Existing Group</strong>.</p>
+    </section>
+    <h1 id="download-title">Get Family Ledger for Android</h1>
+    <p id="download-status" class="status" role="status">Checking for the latest approved Android release…</p>
+    <a id="download-apk" class="button" href="#" rel="noreferrer noopener" hidden>Get the Android APK</a>
+    <p class="small">Download only from the release link above. If an update is already installed, install over it rather than uninstalling.</p>
+    <noscript><p>This page needs JavaScript to show the current approved release. In Family Ledger, you can still enter the pairing code from your invitation.</p></noscript>
+  </main>
+</body>
+</html>

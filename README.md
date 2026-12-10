@@ -1,2 +1,3 @@
-# shailesh00812.github.io
-Static Family Ledger invite and app download landing only. No app source, APK, or ledger data.
+# Family Ledger invite landing
+
+This repository contains only the invitation and download landing page. It does not contain Android application source, APK binaries, or membership data.
